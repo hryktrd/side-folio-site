@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support &amp; Guide — SideFolio for Claude</title>
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="../">
+          <img src="../assets/icon.svg" alt="SideFolio logo" />
+          <span>SideFolio</span>
+        </a>
+        <div class="nav-links">
+          <a href="../">Home</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+        </div>
+      </nav>
+
+      <main class="prose">
+        <h1>Support &amp; Quick Start</h1>
+
+        <h2>Quick Start</h2>
+        <ol>
+          <li>Open <strong>claude.ai</strong> and navigate to any conversation.</li>
+          <li>Click the <strong>SideFolio</strong> icon in Chrome's toolbar to open the native Side Panel.</li>
+          <li>Click <strong>+ Save Current Chat</strong> to store the conversation and visible Artifacts locally.</li>
+          <li>Create folders, pin important threads, search across all text, or export clean Markdown / Obsidian notes with YAML frontmatter.</li>
+        </ol>
+
+        <h2 id="import-guide">How to Import Your Past History (<code>conversations.json</code>)</h2>
+        <ol>
+          <li>In Claude, go to <strong>Settings → Privacy → Export Data</strong>.</li>
+          <li>Download and unzip the archive sent to your email.</li>
+          <li>In SideFolio's <strong>Chats</strong> tab, click <strong>Import conversations.json</strong> and select <code>conversations.json</code>.</li>
+          <li>All past conversations are indexed locally and deduplicated by UUID so re-importing never duplicates your folders or pins.</li>
+        </ol>
+
+        <h2>Troubleshooting</h2>
+        <h3>Prompt insertion copied to clipboard instead of typing directly</h3>
+        <p>
+          If Claude updates its editor DOM or your cursor is on another page, SideFolio
+          automatically copies the prompt to your clipboard as a safe fallback so you can press
+          <code>Ctrl/Cmd + V</code>.
+        </p>
+
+        <h2 id="pro-roadmap">Planned Pro Roadmap</h2>
+        <p>
+          Future one-time lifetime Pro features include bulk folder export to ZIP/Obsidian Vault,
+          unlimited prompt shortcuts with <code>{{variables}}</code>, and PDF/CSV exports.
+        </p>
+      </main>
+
+      <footer class="footer">
+        <span>© 2026 SideFolio for Claude</span>
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SideFolio for Claude — Folders, Search &amp; Markdown Export</title>
+    <meta
+      name="description"
+      content="A 100% local Chrome Side Panel for Claude: organize chats into folders, full-text search your history, import official conversations.json, save prompt shortcuts, and export Obsidian-ready Markdown."
+    />
+    <meta property="og:title" content="SideFolio for Claude — Folders, Search &amp; Markdown Export" />
+    <meta
+      property="og:description"
+      content="Organize, search, and export Claude chats into clean Markdown &amp; Obsidian notes from Chrome's native Side Panel — 100% local, zero servers."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hryktrd.github.io/side-folio-site/" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SideFolio for Claude",
+        "operatingSystem": "Chrome",
+        "applicationCategory": "ProductivityApplication",
+        "description": "100% local Chrome Side Panel extension for Claude with folder organization, full-text search, official conversations.json import, prompt shortcuts, and Markdown/Obsidian export.",
+        "url": "https://hryktrd.github.io/side-folio-site/",
+        "inLanguage": ["en", "ja", "ko"],
+        "softwareVersion": "0.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="./">
+          <img src="./assets/icon.svg" alt="SideFolio logo" />
+          <span>SideFolio <span style="font-weight:500;color:#9ca3af;font-size:14px;">for Claude</span></span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="./support/">Support</a>
+          <a href="./privacy/">Privacy</a>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div class="pill">Native Chrome Side Panel · 100% Local IndexedDB · Zero Servers</div>
+        <h1>Organize, search &amp; export your Claude chats without breaking the UI</h1>
+        <p>
+          SideFolio lives in Chrome's independent Side Panel — never hacking Claude's sidebar DOM.
+          Group chats into folders, import your official <code>conversations.json</code>, reuse
+          prompts, and export Obsidian-ready Markdown in one click.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">Get Started Free</a>
+          <a class="btn" href="./support/#import-guide">How JSON Import Works</a>
+        </div>
+
+        <div class="mockup-wrap" aria-label="SideFolio Side Panel preview">
+          <div class="mock-main">
+            <div style="font-size:12px;color:#9ca3af;font-weight:700;">claude.ai — Sidebar untouched</div>
+            <div class="mock-bubble"><strong>User:</strong> Compare monthly SaaS vs one-time lifetime pricing for a local-first Chrome extension.</div>
+            <div class="mock-bubble"><strong>Claude:</strong> For zero-server extensions, a one-time lifetime license removes subscription friction and matches user expectations…</div>
+            <div class="mock-bubble" style="font-family:ui-monospace,monospace;font-size:12px;color:#c7d2fe;">export function isProActive(exp: string | null) { return !exp || Date.parse(exp) &gt; Date.now(); }</div>
+          </div>
+          <div class="mock-side">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <strong style="font-size:14px;">SideFolio</strong>
+              <span class="mock-chip" style="color:#4ade80;border-color:rgba(74,222,128,0.35);">100% Local</span>
+            </div>
+            <div class="mock-chip-row">
+              <span class="mock-chip active">All (14)</span>
+              <span class="mock-chip">★ Pinned</span>
+              <span class="mock-chip">Research</span>
+              <span class="mock-chip">Code</span>
+            </div>
+            <div class="mock-item">
+              <strong>★ Q4 Pricing Strategy Review</strong>
+              <span>12 msgs · 1 artifact · Copy MD · .md</span>
+            </div>
+            <div class="mock-item">
+              <strong>Obsidian Knowledge Workflow</strong>
+              <span>8 msgs · Imported · Copy MD · .md</span>
+            </div>
+            <div class="mock-item">
+              <strong>Chrome MV3 Side Panel Checklist</strong>
+              <span>6 msgs · Research · Copy MD · .md</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section id="features" class="section">
+        <div class="section-header">
+          <h2>Built to stay reliable when Claude updates its UI</h2>
+          <p>Other folder extensions break every time Claude tweaks its sidebar. SideFolio isolates everything cleanly.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Native Side Panel Design</h3>
+            <p>Never mutates Claude's left sidebar DOM. Manage folders, search, and prompts cleanly beside any active chat.</p>
+          </div>
+          <div class="card">
+            <h3>Full-Text Local Search</h3>
+            <p>Search across titles, user prompts, Claude answers, tags, and captured Artifacts instantly via browser IndexedDB.</p>
+          </div>
+          <div class="card">
+            <h3>Official JSON History Import</h3>
+            <p>Drag in <code>conversations.json</code> from Claude's official Settings export to index hundreds of past chats safely without unofficial API calls.</p>
+          </div>
+          <div class="card">
+            <h3>Clean Markdown &amp; Obsidian Export</h3>
+            <p>Preserves headings, fenced code blocks with language tags, GFM tables, YAML frontmatter, and extracted Artifacts.</p>
+          </div>
+          <div class="card">
+            <h3>1-Click Prompt Shortcuts</h3>
+            <p>Save reusable prompts and insert them directly into Claude's composer (with automatic clipboard fallback).</p>
+          </div>
+          <div class="card">
+            <h3>100% Local Privacy</h3>
+            <p>Zero external servers, zero analytics, and minimal permissions (<code>sidePanel</code>, <code>storage</code>, <code>activeTab</code>, <code>scripting</code>).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="section-header">
+          <h2>Free core organization — optional lifetime upgrade later</h2>
+          <p>Organize, search, import, and export single chats free forever. No cloud account required.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card price-card">
+            <div>
+              <h3>Free</h3>
+              <div class="price">$0 <span>/ forever</span></div>
+              <ul class="feature-list">
+                <li>Unlimited local folders, pins &amp; full-text search</li>
+                <li>Official <code>conversations.json</code> bulk import</li>
+                <li>Single-chat + Artifacts Markdown &amp; Obsidian export</li>
+                <li>Up to 5 reusable prompt shortcuts</li>
+                <li>Full local Vault JSON backup &amp; restore</li>
+              </ul>
+            </div>
+            <a class="btn" href="./support/">Quick Start Guide</a>
+          </div>
+          <div class="card price-card featured">
+            <div>
+              <h3>Pro (Planned)</h3>
+              <div class="price">$19 <span>/ one-time lifetime</span></div>
+              <ul class="feature-list">
+                <li>Everything in Free</li>
+                <li>Bulk folder export to ZIP / Obsidian Vault</li>
+                <li>Unlimited prompt shortcuts with <code>{{variables}}</code></li>
+                <li>PDF &amp; CSV archive export</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary" href="./support/#pro-roadmap">Coming Soon via Lemon Squeezy</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="card">
+            <h3>Is SideFolio affiliated with Anthropic?</h3>
+            <p>No. SideFolio for Claude is an independent, unofficial Chrome extension designed to help you organize and back up your own conversations locally.</p>
+          </div>
+          <div class="card">
+            <h3>Are my Claude conversations sent to any server?</h3>
+            <p>Never. All chats, folders, prompts, and exports stay inside your browser's local IndexedDB on your device.</p>
+          </div>
+          <div class="card">
+            <h3>How is it different from extensions that modify Claude's sidebar?</h3>
+            <p>SideFolio uses Chrome's native Side Panel API instead of rewriting Claude's sidebar HTML, so it remains far more resilient to UI updates.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© 2026 SideFolio for Claude. Unofficial local-first utility.</span>
+        <div class="footer-links">
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./terms/">Terms</a>
+          <a href="./support/">Support</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
